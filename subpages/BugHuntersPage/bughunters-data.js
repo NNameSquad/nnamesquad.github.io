@@ -1,6 +1,6 @@
 const bghunters_data = [
   { id: "448894048586170369", bugs: 100 }, { id: "756482164262043720", bugs: 105 }, // App Testers
-  { id: "692026308049240074", bugs: 8 },
+  { id: "692026308049240074", bugs: 9 },
   { id: "817810005255258142", bugs: 3 },
   { id: "636210705632067586", bugs: 2 },
   { id: "563684700376399872", bugs: 1 },
@@ -10,4 +10,4 @@ const bghunters_data = [
   { id: "0", bugs: 0 }, // Users waho deleted their account or asked to remove their stats
 ];
 
-const bughunters_updatetime = "2026-11-26T11:19:00+01:00"; // leave +02:00 for Warsaw timezone
+const bughunters_updatetime = "2026-11-29T21:04:00+01:00"; // leave +02:00 for Warsaw timezone
