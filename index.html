@@ -352,9 +352,9 @@
                     solely for the purpose of completing the verification. Once the
                     verification process is finalized, only your
                     <strong>date of birth</strong> is linked to our bot and made
-                        publicly visible to other server members. Our bot handles data
-                        according to its own privacy policy. You can view the policy
-                        under "Our bots" tab. You can remove your date of birth from
+                    publicly visible to other server members. Our bot handles data
+                    according to its own privacy policy. You can view the policy
+                    under "Our bots" tab. You can remove your date of birth from
                     the bot at any time by contacting us. Please
                     note, doing so will invalidate your verification status. If you have
                     any questions or concerns, please contact us directly. Thank you for
@@ -854,46 +854,53 @@
               text-align: center;
               color: var(--tos-h1-discord);
             ">
-                    Secure online payments are powered by Stripe.<br />
+                    Secure online payments are powered by Stripe.<br /><script async src="https://js.stripe.com/v3/buy-button.js"></script>
                 </p>
-                <h2 style="
-              font-weight: 300;
-              font-size: 24px;
-              color: var(--accent-color);
-              padding-bottom: 0.05em;
-              text-align: left;
-              padding-top: 0.3em;
-            ">
-                    💖 General Support (Tip)
+                <h2 class="shopitem-title">
+                    💖 General Support
                 </h2>
                 <p>
-                    Support us with <strong>any amount</strong> of your choice. Every
-                    bit helps us grow and stay online! For this support, you will
-                    receive the role of
-                    <span style="color: #5c5dff; font-weight: bold; display: inline-block">@（💸）Donator</span>
-                    for a period of 100 days.
+                    Support us with <strong>any donation below</strong> and help us to grow and stay online!<br />
+                    Additionally, you will receive the role of <span
+                        style="color: #5c5dff; font-weight: bold; display: inline-block">@（💸）Donator</span> for a
+                    period of 120 days for your support.
+
                 </p>
-                <div class="shop-buttons">
-                    <script async src="https://js.stripe.com/v3/buy-button.js"></script>
-                    <stripe-buy-button buy-button-id="buy_btn_1URt3IJgbKZPrVXPM2zNCebF"
-                        publishable-key="pk_live_51QbR5EJgbKZPrVXPMV2lkRAUJA9bO53L7V9gyYZPcZaVBZGXp0qHjNaHuGLF4UobFa3Ef04mrieaXSHsdAmMsLIE003JN3duUl">
-                    </stripe-buy-button>
-                    <stripe-buy-button buy-button-id="buy_btn_1URt9IJgbKZPrVXPj1tawL42"
-                        publishable-key="pk_live_51QbR5EJgbKZPrVXPMV2lkRAUJA9bO53L7V9gyYZPcZaVBZGXp0qHjNaHuGLF4UobFa3Ef04mrieaXSHsdAmMsLIE003JN3duUl">
-                    </stripe-buy-button>
-                    <stripe-buy-button buy-button-id="buy_btn_1URtANJgbKZPrVXPU6a1pfqp"
+                <h2 class="shopitem-title">
+                    💲 Premium — 25 PLN / 140 CZK / 6.3 USD / 5.75 EUR
+                </h2>
+                <p>
+                    By purchasing the PREMIUM status, you’re directly supporting the
+                    growth and development of our community. Your contribution helps us
+                    improve and expand the experience for everyone. In return, you’ll
+                    unlock perks and gain recognition as a valued supporter with
+                    <span style="color: #ffad00; font-weight: bold; display: inline-block">@（💲）Premium</span>
+                    role for 30 days. Its same as nitro boosting, but money goes directly to supporting the community
+                    instead of Discord.
+                </p>
+                <div class="shop-buttons" style="text-align: center !important;">
+                    <stripe-buy-button buy-button-id="buy_btn_1UhScoJgbKZPrVXP2BkHKGds"
                         publishable-key="pk_live_51QbR5EJgbKZPrVXPMV2lkRAUJA9bO53L7V9gyYZPcZaVBZGXp0qHjNaHuGLF4UobFa3Ef04mrieaXSHsdAmMsLIE003JN3duUl">
                     </stripe-buy-button>
                 </div>
-                <h2 style="
-              font-weight: 300;
-              font-size: 24px;
-              color: var(--accent-color);
-              padding-bottom: 0.05em;
-              text-align: left;
-              padding-top: 0.3em;
-            ">
-                    🌐 Server companion (Tip)
+                <h2 class="shopitem-title">
+                    💵 Supporter — 12 PLN / 60 CZK / 3 USD / 2.8 EUR
+                </h2>
+                <p>
+                    A significant level of support! Your contribution is highly
+                    appreciated and will make a real difference in helping us continue
+                    our work. In return, you will receive the rank of
+                    <span style=" color: #cb914b; font-weight: bold; display: inline-block">@（💵）Supporter</span>
+                    for a period of 30 days.
+                </p>
+                <div class="shop-buttons" style="text-align: center !important;">
+                    <stripe-buy-button buy-button-id="buy_btn_1UhSnVJgbKZPrVXPWjFWNrlt"
+                        publishable-key="pk_live_51QbR5EJgbKZPrVXPMV2lkRAUJA9bO53L7V9gyYZPcZaVBZGXp0qHjNaHuGLF4UobFa3Ef04mrieaXSHsdAmMsLIE003JN3duUl">
+                    </stripe-buy-button>
+                </div>
+
+                <h2 class="shopitem-title">
+                    💸 Server companion (Tip)
                 </h2>
                 <p>
                     Support us with <strong>€14.00 EUR</strong> and help cover 10% of annual
@@ -912,14 +919,7 @@
                         DONATE (EUR)
                     </button>
                 </div>
-                <h2 style="
-              font-weight: 300;
-              font-size: 24px;
-              color: var(--accent-color);
-              padding-bottom: 0.05em;
-              text-align: left;
-              padding-top: 0.3em;
-            ">
+                <h2 class="shopitem-title">
                     👑 Prestige (Tip)
                 </h2>
                 <p>
@@ -933,141 +933,6 @@
                 <div class="shop-buttons">
                     <button disabled>
                         👑 Contact the server owner to provide this donation
-                    </button>
-                </div>
-
-                <h2 style="
-              font-weight: 300;
-              font-size: 24px;
-              color: var(--accent-color);
-              padding-bottom: 0.05em;
-              text-align: left;
-              padding-top: 0.3em;
-            ">
-                    💲 Status Premium — 100 PLN
-                </h2>
-                <p>
-                    By purchasing the PREMIUM status, you’re directly supporting the
-                    growth and development of our community. Your contribution helps us
-                    improve and expand the experience for everyone. In return, you’ll
-                    unlock perks and gain recognition as a valued supporter with
-                    <span style="color: #ffad00; font-weight: bold; display: inline-block">@（💲）Premium</span>
-                    role for 30 days. Join PREMIUM and make a real difference today!
-                </p>
-                <div class="shop-buttons">
-                    <button disabled>One Time Payment (COMING SOON)</button>
-                    <button disabled>Monthly Subscription (COMING SOON)</button>
-                </div>
-
-                <h2 style="
-              font-weight: 300;
-              font-size: 24px;
-              color: var(--accent-color);
-              padding-bottom: 0.05em;
-              text-align: left;
-              padding-top: 0.3em;
-            ">
-                    🥇 Deserved Supporter — 70 PLN
-                </h2>
-                <p>
-                    The highest level of support! Your generosity means the world to us,
-                    and with your contribution, we can achieve even more. We're
-                    incredibly grateful for your incredible support! In return, you will
-                    receive the rank of
-                    <span style="color: #bd7d35; font-weight: bold; display: inline-block">@（💵）Deserved
-                        Supporter</span>
-                    for a period of 30 days.
-                </p>
-                <div class="shop-buttons">
-                    <button onclick="
-                window.open(
-                  'https://donate.stripe.com/eVabKEgkS2otgCI8wS',
-                  '_blank',
-                )
-              ">
-                        One Time Payment
-                    </button>
-                    <button onclick="
-                window.open(
-                  'https://buy.stripe.com/eVa7uo2u2fbffyEdRd',
-                  '_blank',
-                )
-              ">
-                        Monthly Subscription
-                    </button>
-                </div>
-
-                <h2 style="
-              font-weight: 300;
-              font-size: 24px;
-              color: var(--accent-color);
-              padding-bottom: 0.05em;
-              text-align: left;
-              padding-top: 0.3em;
-            ">
-                    🥈 Supporter — 40 PLN
-                </h2>
-                <p>
-                    A significant level of support! Your contribution is highly
-                    appreciated and will make a real difference in helping us continue
-                    our work. In return, you will receive the rank of
-                    <span style="color: #cb914b; font-weight: bold; display: inline-block">@（💵）Supporter</span>
-                    for a period of 30 days.
-                </p>
-                <div class="shop-buttons">
-                    <button onclick="
-                window.open(
-                  'https://donate.stripe.com/9AQdSMfgO2ot9agbJ6',
-                  '_blank',
-                )
-              ">
-                        One Time Payment
-                    </button>
-                    <button onclick="
-                window.open(
-                  'https://buy.stripe.com/7sI3e86Ki2otcms00p',
-                  '_blank',
-                )
-              ">
-                        Monthly Subscription
-                    </button>
-                </div>
-
-                <h2 style="
-              font-weight: 300;
-              font-size: 24px;
-              color: var(--accent-color);
-              padding-bottom: 0.05em;
-              text-align: left;
-              padding-top: 0.3em;
-            ">
-                    🥉 Symbolic Supporter — 10 PLN
-                </h2>
-                <p>
-                    A wonderful gesture of support! Every little bit helps, and your
-                    contribution is truly valued by us. In return, you will receive the
-                    rank of
-                    <span style="color: #daa661; font-weight: bold; display: inline-block">@（💵）Symbolic
-                        Supporter</span>
-                    for a period of 30 days.
-                </p>
-
-                <div class="shop-buttons">
-                    <button onclick="
-                window.open(
-                  'https://donate.stripe.com/aEUg0U7Omd379ag14w',
-                  '_blank',
-                )
-              ">
-                        One Time Payment
-                    </button>
-                    <button onclick="
-                window.open(
-                  'https://buy.stripe.com/dR63e86Ki1kp5Y4eVn',
-                  '_blank',
-                )
-              ">
-                        Monthly Subscription
                     </button>
                 </div>
 
@@ -1149,8 +1014,10 @@
                         request. We reserve the right not to respond to spam, inappropriate content, or messages that do
                         not require a reply. Abuse will result in permanent blocking.
 
-                        Please avoid sending confidential personal details. <b>Official emails from us originate only from
-                        nnamesquad@gmail.com.</b> If you receive a message from any other address claiming to represent us,
+                        Please avoid sending confidential personal details. <b>Official emails from us originate only
+                            from
+                            nnamesquad@gmail.com.</b> If you receive a message from any other address claiming to
+                        represent us,
                         please forward it to us immediately for verification.
                     </p>
                 </div>

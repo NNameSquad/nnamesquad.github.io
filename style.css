@@ -1227,6 +1227,15 @@ li::before {
   animation: soon-pulse 0.5s ease-in-out 3;
 }
 
+.shopitem-title {
+  font-weight: 300;
+  font-size: 24px;
+  color: var(--accent-color);
+  padding-bottom: 0.05em;
+  text-align: left;
+  padding-top: 0.3em;
+}
+
 /* Shop buttons styling */
 .shop-buttons {
   display: grid;
@@ -1524,13 +1533,13 @@ a:hover {
   letter-spacing: 0.12em;
 }
 
-.card-icon > span[aria-hidden="true"] {
+.card-icon>span[aria-hidden="true"] {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
 }
 
-.card-icon > span[aria-hidden="true"]::before {
+.card-icon>span[aria-hidden="true"]::before {
   width: 1.2rem;
   height: 1px;
   background: currentColor;
@@ -1812,6 +1821,7 @@ a:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
