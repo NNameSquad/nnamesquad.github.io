@@ -1,4 +1,5 @@
 (function () {
+  const modalVersion = "20261201-2";
   const modalFiles = [
     "homepage",
     "tos",
@@ -46,7 +47,9 @@
 
     const fragments = await Promise.all(
       modalFiles.map(async (name) => {
-        const response = await fetch(`modals/${name}.html`);
+        const response = await fetch(`modals/${name}.html?v=${modalVersion}`, {
+          cache: "no-store",
+        });
         if (!response.ok) {
           throw new Error(
             `Failed to load modals/${name}.html (${response.status} ${response.statusText})`,
