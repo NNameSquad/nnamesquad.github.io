@@ -86,7 +86,7 @@ async function renderBugHunters() {
         }
         container2.innerHTML += `
       <h1 style="font-weight: 300; font-size: 28px; color: var(--tos-h1-discord); padding-top: 0.5em;">
-      <img src="https://nnamesquad.top/subpages/BugHuntersPage/media/bh/AppTesterIcon.png" width="28px" height="28px" alt="[Icon: App Tester Badge]"> App Tester</h1>
+      <img src="https://nnamesquad.top/media/bh/AppTesterIcon.png" width="28px" height="28px" alt="[Icon: App Tester Badge]"> App Tester</h1>
       <p>${html}</p>
   `;
     }
@@ -111,7 +111,7 @@ async function renderBugHunters() {
         visibleHunters,
         20,
         Infinity,
-        "https://nnamesquad.top/subpages/BugHuntersPage/media/bh/BugHunterL3.png",
+        "https://nnamesquad.top/media/bh/BugHunterL3.png",
         "[Icon: BugHunter Level 3 Badge]",
         "BugHunter Level 3",
     );
@@ -119,7 +119,7 @@ async function renderBugHunters() {
         visibleHunters,
         5,
         20,
-        "https://nnamesquad.top/subpages/BugHuntersPage/media/bh/BugHunterL2.png",
+        "https://nnamesquad.top/media/bh/BugHunterL2.png",
         "[Icon: BugHunter Level 2 Badge]",
         "BugHunter Level 2",
     );
@@ -127,7 +127,7 @@ async function renderBugHunters() {
         visibleHunters,
         1,
         5,
-        "https://nnamesquad.top/subpages/BugHuntersPage/media/bh/BugHunterL1.png",
+        "https://nnamesquad.top/media/bh/BugHunterL1.png",
         "[Icon: BugHunter Level 1 Badge]",
         "BugHunter Level 1",
     );
