@@ -1,16 +1,170 @@
 <div id="roles-modal" class="modal hidden">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h2>Roles benefits</h2>
-                <button class="close-btn" onclick="closeModal('roles-modal')">
-                    &times;
-                </button>
+    <div class="modal-content roles-modal-content">
+        <div class="modal-header">
+            <h2>Roles Benefits</h2>
+            <button class="close-btn" onclick="closeModal('roles-modal')" aria-label="Close Roles Benefits">
+                &times;
+            </button>
+        </div>
+        <div class="profile-content roles-content">
+            <div class="roles-intro">
+                <h1>What You Get</h1>
+                <p>Compare the permissions granted by each community role.</p>
             </div>
-            <div class="profile-content">
-                <div class="modal-placeholder">
-                    This module's content is not currently available. Please check back
-                    at a later time.
-                </div>
+
+            <div class="roles-table-scroll" tabindex="0" aria-label="Scrollable roles benefits comparison">
+                <table class="roles-benefits-table">
+                    <caption class="visually-hidden">Permissions available for community roles</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Benefits</th>
+                            <th scope="col" class="role-column-heading" style="--role-color: #ff40d9;">
+                                <span>Nitro Booster</span>
+                            </th>
+                            <th scope="col" class="role-column-heading" style="--role-color: #ffad00;">
+                                <span>Premium</span>
+                            </th>
+                            <th scope="col" class="role-column-heading" style="--role-color: #cb914b;">
+                                <span>Supporter</span>
+                            </th>
+                            <th scope="col" class="role-column-heading" style="--role-color: #5c5dff;">
+                                <span>Donator</span>
+                            </th>
+                            <th scope="col" class="role-column-heading everyone-heading"
+                                style="--role-color: #99aab5;">
+                                <span>@everyone</span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">View audit log</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">View server insights</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Change nickname</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Share HTTPS links / GIFs</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td>
+                                <span class="benefit-conditional" title="Active or ID verified user"
+                                    aria-label="Available to Active or ID verified users">💮 🛂</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Attach files</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td>
+                                <span class="benefit-conditional" title="Active or ID verified user"
+                                    aria-label="Available to Active or ID verified users">💮 🛂</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Add reactions</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td>
+                                <span class="benefit-conditional" title="Active or ID verified user"
+                                    aria-label="Available to Active or ID verified users">💮 🛂</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Use external emoji</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Use external stickers</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Send TTS / voice messages</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Use soundboard</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Use external soundboard sounds</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Set voice channel status</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Create events</th>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-yes" aria-label="Available">✓</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                            <td><span class="benefit-no" aria-label="Not available">—</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="roles-legend" aria-label="Special role legend">
+                <a href="https://discord.com/channels/643524342923264012/798329074380308540/1512376032458575922"
+                    target="_blank" rel="noopener">
+                    <span aria-hidden="true">💮</span> Active user
+                </a>
+                <a href="https://discord.com/channels/643524342923264012/1036238456491360346" target="_blank"
+                    rel="noopener">
+                    <span aria-hidden="true">🛂</span> ID verified user
+                </a>
+                <p>Active and ID verified users receive the marked @everyone benefits.</p>
             </div>
         </div>
     </div>
+</div>
