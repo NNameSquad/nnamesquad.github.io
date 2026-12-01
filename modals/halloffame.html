@@ -1,0 +1,318 @@
+<div id="halloffame-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Hall of Fame</h2>
+                <button class="close-btn" onclick="closeModal('halloffame-modal')">
+                    &times;
+                </button>
+            </div>
+            <div class="profile-content">
+                <h1 style="font-weight: 300; font-size: 28px">
+                    We would like to express our gratitude to the following people:
+                </h1>
+
+                <h1 style="
+              font-weight: 300;
+              font-size: 28px;
+              color: var(--tos-h1-discord);
+              padding-top: 1.5em;
+            ">
+                    Top of The Year:
+                </h1>
+                <div class="user-profiles-row">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/???-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">???</h3>
+                            <div class="profile-roles">
+                                <span class="role">User of The Year 2026</span>
+                            </div>
+                            <p class="profile-desc">We'll find out soon!</p>
+                        </div>
+                    </div>
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/???-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">???</h3>
+                            <div class="profile-roles">
+                                <span class="role">Staff of The Year 2026</span>
+                            </div>
+                            <p class="profile-desc">We'll find out soon!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hof-toggle-wrap">
+                    <button type="button" class="hof-toggle-btn" onclick="toggleHofHistory(this)" aria-expanded="false"
+                        aria-controls="hof-history">
+                        <span class="hamburger-icon"><span></span><span></span><span></span></span>
+                        <span class="hof-toggle-label">Past Winners</span>
+                    </button>
+                </div>
+                <div id="hof-history" class="hof-history">
+                    <div class="hof-columns">
+                        <div class="hof-column">
+                            <h2 class="hof-column-title">User of The Year</h2>
+                            <div class="profile-card hof-badge-card">
+                                <div class="profile-avatar">
+                                    <img src="media/users-logo/543518302593482752-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                                </div>
+                                <div class="profile-info">
+                                    <h3 class="profile-username">Akiś</h3>
+                                    <div class="profile-roles">
+                                        <span class="role">2021</span>
+                                        <span class="role">2022</span>
+                                    </div>
+                                    <p class="profile-desc">543518302593482752</p>
+                                </div>
+                            </div>
+                            <div class="profile-card hof-badge-card">
+                                <div class="profile-avatar">
+                                    <img src="media/users-logo/692026308049240074-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                                </div>
+                                <div class="profile-info">
+                                    <h3 class="profile-username">Kotek</h3>
+                                    <div class="profile-roles">
+                                        <span class="role">2023</span>
+                                        <span class="role">2024</span>
+                                        <span class="role">2025</span>
+                                    </div>
+                                    <p class="profile-desc">692026308049240074</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hof-column">
+                            <h2 class="hof-column-title">🛡️ Staff of The Year</h2>
+                            <div class="profile-card hof-badge-card">
+                                <div class="profile-avatar">
+                                    <img src="media/users-logo/756482164262043720-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                                </div>
+                                <div class="profile-info">
+                                    <h3 class="profile-username">Kirka</h3>
+                                    <div class="profile-roles">
+                                        <span class="role">2021</span>
+                                        <span class="role">2024</span>
+                                    </div>
+                                    <p class="profile-desc">756482164262043720</p>
+                                </div>
+                            </div>
+                            <div class="profile-card hof-badge-card">
+                                <div class="profile-avatar">
+                                    <img src="media/users-logo/448894048586170369-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                                </div>
+                                <div class="profile-info">
+                                    <h3 class="profile-username">Sayouri</h3>
+                                    <div class="profile-roles">
+                                        <span class="role">2022</span>
+                                        <span class="role">2023</span>
+                                        <span class="role">2025</span>
+                                    </div>
+                                    <p class="profile-desc">448894048586170369</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h1 style="
+              font-weight: 300;
+              font-size: 28px;
+              color: var(--tos-h1-discord);
+              padding-top: 1.5em;
+            ">
+                    Very Meritorious:
+                </h1>
+                <div class="user-profiles-row">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/448894048586170369-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">Sayouri</h3>
+                            <div class="profile-roles">
+                                <span class="role">Huge impact on server development</span>
+                            </div>
+                            <p class="profile-desc">448894048586170369</p>
+                        </div>
+                    </div>
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/543518302593482752-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">Akiś</h3>
+                            <div class="profile-roles">
+                                <span class="role">Huge impact on server development</span>
+                            </div>
+                            <p class="profile-desc">543518302593482752</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="user-profiles-row">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/756482164262043720-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">Kirka</h3>
+                            <div class="profile-roles">
+                                <span class="role">Huge impact on the early development of the server</span>
+                            </div>
+                            <p class="profile-desc">756482164262043720</p>
+                        </div>
+                    </div>
+                </div>
+                <h1 style="
+              font-weight: 300;
+              font-size: 28px;
+              color: var(--tos-h1-discord);
+              padding-top: 1.5em;
+            ">
+                    Meritorious:
+                </h1>
+                <div class="user-profiles-row">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/531129228532645888-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">Jases</h3>
+                            <div class="profile-roles">
+                                <span class="role">Meritorious</span>
+                            </div>
+                            <p class="profile-desc">531129228532645888</p>
+                        </div>
+                    </div>
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/376320713101148163-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">Budyniowa</h3>
+                            <div class="profile-roles">
+                                <span class="role">Meritorious, <br />Retired Staff</span>
+                            </div>
+                            <p class="profile-desc">376320713101148163</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="user-profiles-row">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/636210705632067586-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">VerciQ</h3>
+                            <div class="profile-roles">
+                                <span class="role">Meritorious, <br />Staff Member</span>
+                            </div>
+                            <p class="profile-desc">636210705632067586</p>
+                        </div>
+                    </div>
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/692026308049240074-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">Kotek</h3>
+                            <div class="profile-roles">
+                                <span class="role">Meritorious</span>
+                            </div>
+                            <p class="profile-desc">692026308049240074</p>
+                        </div>
+                    </div>
+                </div>
+                <h1 style="
+              font-weight: 300;
+              font-size: 28px;
+              color: var(--tos-h1-discord);
+              padding-top: 0.5em;
+            ">
+                    Special Thanks:
+                </h1>
+                <div class="user-profiles-row">
+                    <div class="profile-card-big">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/239932087925342209-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">MrsPatriciaS</h3>
+                            <div class="profile-roles">
+                                <span class="role">The biggest financial support.</span>
+                            </div>
+                            <p class="profile-desc">
+                                Support time:<br />15/12/2020 - 01/08/2022<br />Total support
+                                amount:<br />780 PLN
+                            </p>
+                            <p class="profile-desc-id">239932087925342209</p>
+                        </div>
+                    </div>
+                    <div class="profile-card-big">
+                        <div class="profile-avatar">
+                            <img src="media/users-logo/1142127344862122125-logo.png" alt="User avatar" onerror="
+                    this.onerror = null;
+                    this.src = 'media/discord.ico';
+                  " />
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-username">Lucky Luke</h3>
+                            <div class="profile-roles">
+                                <span class="role">Giant fundraising support for one of our staff members' cat
+                                    surgery.</span>
+                            </div>
+                            <p class="profile-desc">
+                                Support date: 16.11.2024<br />Total support amount:<br />1800
+                                PLN (60% of goal)
+                            </p>
+                            <p class="profile-desc-id">1142127344862122125</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>

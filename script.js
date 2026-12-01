@@ -86,11 +86,28 @@ function closeModal(modalId) {
 }
 
 // Init handlers and misc on DOM ready
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", async function () {
+  try {
+    await window.modalsReady;
+  } catch (error) {
+    console.error("The site modals could not be loaded.", error);
+    return;
+  }
+
   // Footer year
   document.querySelectorAll("#current-year").forEach((yearEl) => {
     yearEl.textContent = new Date().getFullYear();
   });
+
+  const languageSelect = document.getElementById("rules-language");
+  updateRulesContent(languageSelect ? languageSelect.value : "pl");
+  if (languageSelect) {
+    languageSelect.addEventListener("change", () => {
+      updateRulesContent(languageSelect.value);
+    });
+  }
+
+  fillStaffProfiles();
 
   // Particles (guard if library/file not present)
   try {
@@ -376,17 +393,6 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#039;");
 }
-
-document.addEventListener("DOMContentLoaded", () => {
-  const languageSelect = document.getElementById("rules-language");
-  updateRulesContent(languageSelect ? languageSelect.value : "pl");
-  if (languageSelect) {
-    languageSelect.addEventListener("change", () => {
-      updateRulesContent(languageSelect.value);
-    });
-  }
-});
-window.addEventListener("load", fillStaffProfiles);
 
 // Render contacts as small buttons (email, discord, website, twitter)
 function renderContactsHtml(contacts) {
