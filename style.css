@@ -1113,7 +1113,7 @@ li::before {
 }
 
 .modal-content.roles-modal-content {
-  width: min(100%, 1180px);
+  width: min(100%, 1230px);
 }
 
 .roles-content {
