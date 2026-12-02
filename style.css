@@ -1114,6 +1114,7 @@ li::before {
 
 .modal-content.roles-modal-content {
   width: min(100%, 1230px);
+  max-width: 1230px;
 }
 
 .roles-content {
@@ -1140,7 +1141,7 @@ li::before {
 }
 
 .roles-table-scroll {
-  overflow-x: auto;
+  overflow-x: hidden;
   border: 1px solid var(--border-color);
   border-radius: 16px;
   background: rgba(10, 11, 15, 0.72);
@@ -1154,7 +1155,7 @@ li::before {
 
 .roles-benefits-table {
   width: 100%;
-  min-width: 920px;
+  min-width: 0;
   border-collapse: separate;
   border-spacing: 0;
   table-layout: fixed;
@@ -1182,7 +1183,7 @@ li::before {
   position: sticky;
   left: 0;
   z-index: 2;
-  width: 255px;
+  width: clamp(110px, 23vw, 255px);
   padding-left: 1.25rem;
   text-align: left;
 }
@@ -1224,6 +1225,7 @@ li::before {
   border-radius: 12px;
   background: color-mix(in srgb, var(--role-color) 10%, transparent);
   color: var(--role-color);
+  overflow-wrap: anywhere;
 }
 
 .everyone-heading span {
@@ -1244,6 +1246,82 @@ li::before {
   white-space: nowrap;
   font-size: 1.1rem;
   letter-spacing: 0.2rem;
+}
+
+@media (max-width: 768px) {
+  .roles-content {
+    padding: 0.75rem;
+  }
+
+  .roles-intro {
+    margin-bottom: 1rem;
+  }
+
+  .roles-benefits-table th,
+  .roles-benefits-table td {
+    padding: 0.7rem 0.2rem;
+  }
+
+  .roles-benefits-table thead th {
+    height: 72px;
+    font-size: clamp(0.58rem, 1.8vw, 0.78rem);
+  }
+
+  .roles-benefits-table th:first-child {
+    width: clamp(100px, 30vw, 175px);
+    padding-left: 0.65rem;
+  }
+
+  .roles-benefits-table thead th:first-child,
+  .roles-benefits-table tbody th {
+    font-size: clamp(0.68rem, 2.1vw, 0.86rem);
+    overflow-wrap: anywhere;
+  }
+
+  .roles-benefits-table tbody td {
+    font-size: clamp(0.72rem, 2.2vw, 1rem);
+    overflow-wrap: anywhere;
+  }
+
+  .role-column-heading span {
+    min-height: 54px;
+    padding: 0.35rem 0.15rem;
+    border-radius: 8px;
+  }
+
+  .benefit-yes {
+    font-size: 1.15rem;
+  }
+
+  .benefit-conditional {
+    white-space: normal;
+    font-size: 0.9rem;
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .roles-intro h1 {
+    font-size: 1.6rem;
+  }
+
+  .roles-intro p {
+    font-size: 0.8rem;
+  }
+
+  .roles-benefits-table th:first-child {
+    width: 31%;
+  }
+
+  .roles-benefits-table th,
+  .roles-benefits-table td {
+    padding-right: 0.1rem;
+    padding-left: 0.1rem;
+  }
+
+  .role-column-heading span {
+    font-size: 0.58rem;
+  }
 }
 
 .roles-legend {
