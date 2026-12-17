@@ -1,7 +1,8 @@
 const boosters_data = [
   { id: "448894048586170369", boosts: 66 }, // Sayo
-  // Boosting (2) since 5.01.2025 | +2 on the 4th of every month | Remove 2 boosts if boost canceled before 04.01.2027
-  { id: "756482164262043720", boosts: 52 }, // Kirka
+  // Boosting (2) since 5.01.2025 | +2 on the 5th of every month | Remove 2 boosts if boost canceled before 04.01.2027
+  { id: "756482164262043720", boosts: 54 }, // Kirka
+  // Boosting (2) since 14.12.2026 | +2 on the 14th of every month | Remove 2 boosts if boost canceled before 13.01.2027
   { id: "692026308049240074", boosts: 14 }, // Kotek
   { id: "239932087925342209", boosts: 10 }, // AfterPati
   { id: "531129228532645888", boosts: 6 }, // Jases
@@ -22,5 +23,5 @@ const boosters_data = [
 ];
 
 // Last update:
-// ID:448894048586170369 - Added 2 boosts
-const boosters_updatetime = "2026-12-04T21:27:00+01:00"; // leave +01:00 for Warsaw timezone
+// ID:756482164262043720 - Added 2 boosts
+const boosters_updatetime = "2026-12-17T14:43:00+01:00"; // leave +01:00 for Warsaw timezone
